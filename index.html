@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roleta de Sorteios</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 Roleta de Sorteios</h1>
+            <p>Sistema de Premiação com Prioridades</p>
+        </div>
+
+        <div class="main-content">
+            <div class="wheel-section">
+                <div class="wheel-container">
+                    <div class="wheel-pointer"></div>
+                    <div class="wheel" id="wheel"></div>
+                </div>
+            </div>
+
+            <div class="form-section">
+                <div class="form-group">
+                    <label for="brokerCode">Código da Corretora (até 6 dígitos):</label>
+                    <input type="number" id="brokerCode" placeholder="Digite o código" max="999999" min="1">
+                </div>
+
+                <div class="form-group">
+                    <label for="participantName">Nome do Participante:</label>
+                    <input type="text" id="participantName" placeholder="Digite o nome completo">
+                </div>
+
+                <button class="spin-button" id="spinButton" disabled>
+                    🎲 GIRAR ROLETA
+                </button>
+            </div>
+
+            <audio id="spin-sound" src="https://cdn.pixabay.com/download/audio/2021/08/09/audio_3b1f99b37a.mp3?filename=wheel-spin-1.mp3"></audio>
+            <div class="result-section">
+                <div class="result-display" id="resultDisplay">
+                    <h2 id="prizeResult">🎉 Parabéns!</h2>
+                    <p id="winnerResult">Ganhador: <strong></strong></p>
+                    <p id="brokerResult">Corretora: <strong></strong></p>
+                </div>
+
+                <div class="winners-section">
+                    <div class="winners-header">
+                        <h3>🏆 Lista de Premiados</h3>
+                        <button class="clear-button" id="clearButton">🗑️ Limpar Lista</button>
+                    </div>
+                    <div class="winners-list" id="winnersList">
+                        <div class="empty-state">
+                            Nenhum sorteio realizado ainda
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
